@@ -31,6 +31,8 @@ Un donjon sans fin, fait de salles à énigme inventées par les joueurs. Chaque
 - **Drogues / alcool** : non
 - **Jeux d'argent** : non
 - **Discrimination / haine** : non
+- **Langue du créateur** : français
+- **Exemple de suggestion** : un mode à deux joueurs
 
 ## Priorités primordiales
 
