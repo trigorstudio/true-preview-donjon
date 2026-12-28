@@ -37,7 +37,7 @@ Un donjon sans fin, fait de salles à énigme inventées par les joueurs. Chaque
 - La salle est jouable : 4 à 7 bulles d'une phrase, 2 ou 3 choix, une seule bonne réponse.
 - L'énigme est juste : les indices suffisent à trouver la réponse, sans hasard ni connaissance rare.
 - Le ton est celui d'un donjon fantastique : dangereux, malin, avec un peu d'humour noir. Violence et peur restent fictives, sans scène gore.
-- Le décor est une peinture dark fantasy semi-réaliste, sans personnage au premier plan ni aucun texte. Son tiers bas reste sombre et vide, car les bulles s'y affichent.
+- Le décor est une illustration dark fantasy à l'encre et à l'aquarelle, comme dessinée à la main : contours noirs épais et irréguliers, hachures dans les ombres, lavis de couleur visibles. La peinture va jusqu'aux quatre bords, sans papier blanc ni cadre. Ni personnage au premier plan ni aucun texte. Son tiers bas reste sombre et simple, car les bulles s'y affichent.
 
 ## Priorités secondaires
 
