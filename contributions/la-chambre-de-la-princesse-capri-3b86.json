@@ -1,0 +1,32 @@
+{
+  "name": "La chambre de la princesse capricieuse",
+  "createdAt": "2026-12-29T14:18:31.272Z",
+  "salle": {
+    "nom": "La chambre de la princesse capricieuse",
+    "bulles": [
+      "La chambre de la princesse sent la rose fanée et la peur ancienne.",
+      "La princesse capricieuse trône sur son lit à baldaquin et te toise comme un monstre possible.",
+      "Petite, je me cache sous la couette en attendant mes parents, mais ils ne viennent jamais.",
+      "Alors j'ordonne qu'on tue tout le monde pour être sûre de tuer le monstre, et tout le monde meurt.",
+      "Les monstres ne viennent jamais quand on attend ses parents : ils préfèrent le moment où l'on est seul.",
+      "La couette est trop douce et trop haute pour eux ; ils choisissent l'endroit le plus bas et le plus sombre de la chambre.",
+      "La princesse te demande si tu es un monstre, puis où tu veux aller."
+    ],
+    "choix": [
+      {
+        "texte": "Tu te glisses sous la couette, bien au chaud."
+      },
+      {
+        "texte": "Tu te glisses sous le lit, dans l'ombre."
+      },
+      {
+        "texte": "Tu attends ses parents avec elle, sagement."
+      }
+    ],
+    "scelle": "v1._c6kAxChqFK4Qhw41vX6Vl5Lxas-XwmLZNF9Qik2y_P6oq12mXj3Y13EB6e5RQ5xKfYt_ySn5sNwBlWiEzzk6Nxcx0oMQXgwTxzOfTBjk5zQYJVAtI9ID7Ssex8NB45wENAqedxaRYQnbMauP_j6pvgKwzR5MDUt4qChD0SKJIL0G647Owd88d0m0VpB-rnCyTv2nBEDP50U48Eu3A-KOi7O0C-5eeznuaa2FQfdDEwscytivq5ioILxEToAcyFkJnrRPXqctT5dzK11pOXIdzrfUWV8KfPZ9MEX9vKLlv1KCAHW78_54S8DdTI643EpFX5kcvGWk0gnDZ8bbojj6cwyUl4q8pOulXdGRF5i1eCBF3jvY6fY-6BDJ9TZ-tOQjh6GTG84_bno3_2DUW3rbXKGks_qVmT_E6qWREESMpqe-HHUR1WeW9X5k6hvuzLhL2S2Kc1CLjLmYlyuQoRrj1Uz_ZGJLIlYUYG2AN-dt-NQqK2DOXr5eu0Iz4YNgwloiMBLMNjlqJgYmiNsPQqnLhtL0JbBT0aSrhePbONyiHIz5vaWw1wJHRuOHtx-NPPqqdAG_XqzZSJY7USl2Cd6wDx-8ZbgTRBubbLJRcC8mrV8GdXxcgpRW6d8vp0g6CNk3UNBEHJWytLNhUQ8o85UA2UpDvfuxM5tOdbCOpXNG-y6yKZf0uJgJrU66m0a7s56gH8iWrMPFT27Z6pokhig7-n2aEyuowY1mHhpZc8wppm5smBo7Di96f7xy1kixft1nkbsDRKMkmQBz7YuxRmxxThGfdnqthMRPzPMig09sBYqTttI88Vgdg9M7lR9tWuE7Zi_7SVPlPBBYA5b71RV418oiG8yWwpYXAa1YsVWZlqC4voqo4bPEdoPAA"
+  },
+  "scope": "cell",
+  "author": "Trigor#839737655772",
+  "note": "Salle à énigme",
+  "supersedes": []
+}
